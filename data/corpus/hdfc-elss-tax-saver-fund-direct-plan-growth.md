@@ -1,7 +1,7 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-28'
-content_hash: 46a0f7058f05bdfe4413d20bce043fe30bf5e8200b08690e9550b6959f58e7e7
+content_captured_at: '2026-11-29'
+content_hash: 1b7320dd064d112eeabf472aa27594a9674f57ee76273b2f73991f2daf03fe61
 document_type: groww_scheme_page
 expense_ratio_display: 1.18%
 facts_extraction_status: complete
@@ -14,7 +14,7 @@ rating_display: '5'
 scheme_category: elss
 scheme_id: hdfc_elss_direct_growth
 scheme_name: HDFC ELSS Tax Saver Fund Direct Plan Growth
-scrape_run_id: '46144358570'
+scrape_run_id: '46263172660'
 source_url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 ---
 
@@ -48,10 +48,10 @@ Monthly SIPOne timeMonthly investment₹5,000
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹63,811 |  | +6.35% |
-| 3 years | ₹1,80,000 | ₹2,01,459 |  | +11.92% |
-| 5 years | ₹3,00,000 | ₹4,23,577 |  | +41.19% |
-| 10 years | ₹6,00,000 | ₹13,24,176 |  | +120.70% |
+| 1 year | ₹60,000 | ₹63,225 |  | +5.38% |
+| 3 years | ₹1,80,000 | ₹1,99,456 |  | +10.81% |
+| 5 years | ₹3,00,000 | ₹4,19,239 |  | +39.75% |
+| 10 years | ₹6,00,000 | ₹13,10,226 |  | +118.37% |
 
 ## Holdings (64)
 
@@ -142,9 +142,9 @@ Annualised returnsAbsolute returns
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +14.6% | +15.7% | +14.3% | +14.4% |
-| Category average (Equity ELSS) | +12.5% | +12.3% | +14.7% | +17.4% |
-| Rank (Equity ELSS) | 8 | 2 | 17 | -- |
+| Fund returns | +14.2% | +15.5% | +14.2% | +14.3% |
+| Category average (Equity ELSS) | +12.3% | +12.2% | +14.7% | +17.3% |
+| Rank (Equity ELSS) | 8 | 2 | 15 | -- |
 
 ## Understand terms
 
