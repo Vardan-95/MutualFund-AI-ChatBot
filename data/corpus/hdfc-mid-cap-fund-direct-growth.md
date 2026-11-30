@@ -1,6 +1,6 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-29'
+content_captured_at: '2026-11-30'
 content_hash: 006410aa7ffd9e5af9ae8077a0e7966a683670338b45cb98ffefbaa20e0fe13c
 document_type: groww_scheme_page
 expense_ratio_display: 0.73%
@@ -14,7 +14,7 @@ rating_display: '4'
 scheme_category: mid_cap
 scheme_id: hdfc_mid_cap_direct_growth
 scheme_name: HDFC Mid Cap Fund Direct Growth
-scrape_run_id: '46263172660'
+scrape_run_id: '46439397353'
 source_url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 ---
 

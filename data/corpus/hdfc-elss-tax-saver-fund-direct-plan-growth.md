@@ -1,7 +1,7 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-29'
-content_hash: 1b7320dd064d112eeabf472aa27594a9674f57ee76273b2f73991f2daf03fe61
+content_captured_at: '2026-11-30'
+content_hash: df1b6a49f5f7c0c011b8ab8c18a34e39bec6923f59b07a8e542f528b0b814140
 document_type: groww_scheme_page
 expense_ratio_display: 1.18%
 facts_extraction_status: complete
@@ -14,7 +14,7 @@ rating_display: '5'
 scheme_category: elss
 scheme_id: hdfc_elss_direct_growth
 scheme_name: HDFC ELSS Tax Saver Fund Direct Plan Growth
-scrape_run_id: '46263172660'
+scrape_run_id: '46439397353'
 source_url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 ---
 
@@ -144,7 +144,7 @@ Annualised returnsAbsolute returns
 | --- | --- | --- | --- | --- |
 | Fund returns | +14.2% | +15.5% | +14.2% | +14.3% |
 | Category average (Equity ELSS) | +12.3% | +12.2% | +14.7% | +17.3% |
-| Rank (Equity ELSS) | 8 | 2 | 15 | -- |
+| Rank (Equity ELSS) | 8 | 3 | 17 | -- |
 
 ## Understand terms
 

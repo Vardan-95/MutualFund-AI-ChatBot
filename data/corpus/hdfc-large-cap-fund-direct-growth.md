@@ -1,7 +1,7 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-29'
-content_hash: b47657ba98cfa2df0f172d8745284c1d3556c82938450c1ab0d5143b0799652d
+content_captured_at: '2026-11-30'
+content_hash: 9d6444a9e729d6bc031f6785fcd73ee88efd41f1615dfea4a481f1c912d0e345
 document_type: groww_scheme_page
 expense_ratio_display: 0.99%
 facts_extraction_status: complete
@@ -14,7 +14,7 @@ rating_display: '4'
 scheme_category: large_cap
 scheme_id: hdfc_large_cap_direct_growth
 scheme_name: HDFC Large Cap Fund Direct Growth
-scrape_run_id: '46263172660'
+scrape_run_id: '46439397353'
 source_url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 ---
 
@@ -128,7 +128,7 @@ Annualised returnsAbsolute returns
 | --- | --- | --- | --- | --- |
 | Fund returns | +10.5% | +12.6% | +13.5% | +13.2% |
 | Category average (Equity Large Cap) | +12.3% | +11.2% | +13.8% | +13.2% |
-| Rank (Equity Large Cap) | 42 | 6 | 12 | -- |
+| Rank (Equity Large Cap) | 50 | 8 | 13 | -- |
 
 ## Understand terms
 

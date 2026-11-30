@@ -1,7 +1,7 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-29'
-content_hash: d4629c3e8abf8bd50c9729a4cfcd90d6a734e0de4bd1fd14508abbc66ce1f665
+content_captured_at: '2026-11-30'
+content_hash: 557d5de134bcf11b7523af7c34a60d3340286ec4299860f1dc183e9cfb94a0e7
 document_type: groww_scheme_page
 expense_ratio_display: 0.74%
 facts_extraction_status: complete
@@ -14,7 +14,7 @@ rating_display: '5'
 scheme_category: equity
 scheme_id: hdfc_equity_direct_growth
 scheme_name: HDFC Equity Fund Direct Growth
-scrape_run_id: '46263172660'
+scrape_run_id: '46439397353'
 source_url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 ---
 
@@ -170,7 +170,7 @@ Annualised returnsAbsolute returns
 | --- | --- | --- | --- | --- |
 | Fund returns | +17.6% | +18.6% | +17.2% | +16.2% |
 | Category average (Equity Flexi Cap) | +12.8% | +12.2% | +14.7% | +14.3% |
-| Rank (Equity Flexi Cap) | 4 | 1 | 3 | -- |
+| Rank (Equity Flexi Cap) | 6 | 1 | 3 | -- |
 
 ## Understand terms
 
