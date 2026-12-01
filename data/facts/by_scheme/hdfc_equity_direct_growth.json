@@ -2,13 +2,13 @@
   "scheme_id": "hdfc_equity_direct_growth",
   "scheme_name": "HDFC Equity Fund Direct Growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-  "content_captured_at": "2026-11-30",
-  "scrape_run_id": "46439397353",
+  "content_captured_at": "2026-12-01",
+  "scrape_run_id": "46754558379",
   "nav": {
-    "display": "₹2,410.36",
-    "amount_inr": 2410.36,
-    "as_of_display": "27 Nov '26",
-    "as_of_iso": "27 Nov '26"
+    "display": "₹2,440.98",
+    "amount_inr": 2440.98,
+    "as_of_display": "01 Dec '26",
+    "as_of_iso": "01 Dec '26"
   },
   "minimum_sip": {
     "display": "₹100",
@@ -28,5 +28,5 @@
   },
   "extraction_status": "complete",
   "missing_fields": [],
-  "facts_hash": "f8a469e1f426341b9f36f55c233bd4015ae063317aa6d9e18f9c09db9f8a9237"
+  "facts_hash": "ef215444a7e2b1530349355b674a0695975b9b848c089f9525984818939380f8"
 }

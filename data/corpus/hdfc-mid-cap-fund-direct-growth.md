@@ -1,20 +1,20 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-30'
-content_hash: 006410aa7ffd9e5af9ae8077a0e7966a683670338b45cb98ffefbaa20e0fe13c
+content_captured_at: '2026-12-01'
+content_hash: 15e55c789ee0a0d41f77f4c37a3389c808b9442a3148708728b4aafcc16708ba
 document_type: groww_scheme_page
 expense_ratio_display: 0.73%
 facts_extraction_status: complete
-facts_hash: 7543a2a368945f8e113463ed00c9f6c0c969c73bd74a7acac41e672b3315fa52
+facts_hash: 28360fba9d3c06816a7e1e5f7ce3c05be860d203d9604a4f974d8a76c0f32335
 fund_size_aum_display: ₹1,00,687.07 Cr
 minimum_sip_display: ₹100
-nav_as_of: 27 Nov '26
-nav_display: ₹232.01
+nav_as_of: 01 Dec '26
+nav_display: ₹233.62
 rating_display: '4'
 scheme_category: mid_cap
 scheme_id: hdfc_mid_cap_direct_growth
 scheme_name: HDFC Mid Cap Fund Direct Growth
-scrape_run_id: '46439397353'
+scrape_run_id: '46754558379'
 source_url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 ---
 
@@ -22,7 +22,7 @@ source_url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 
 | Metric | Value |
 |--------|-------|
-| NAV (as of 27 Nov '26) | ₹232.01 |
+| NAV (as of 01 Dec '26) | ₹233.62 |
 | Minimum SIP | ₹100 |
 | Fund size (AUM) | ₹1,00,687.07 Cr |
 | Expense ratio | 0.73% |
@@ -48,10 +48,10 @@ Monthly SIPOne timeMonthly investment₹5,000
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹62,343 |  | +3.91% |
-| 3 years | ₹1,80,000 | ₹2,05,561 |  | +14.20% |
-| 5 years | ₹3,00,000 | ₹4,55,967 |  | +51.99% |
-| 10 years | ₹6,00,000 | ₹16,29,140 |  | +171.52% |
+| 1 year | ₹60,000 | ₹62,873 |  | +4.79% |
+| 3 years | ₹1,80,000 | ₹2,07,488 |  | +15.27% |
+| 5 years | ₹3,00,000 | ₹4,60,101 |  | +53.37% |
+| 10 years | ₹6,00,000 | ₹16,43,967 |  | +173.99% |
 
 ## Holdings (81)
 
@@ -159,9 +159,9 @@ Annualised returnsAbsolute returns
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +15.8% | +19.5% | +18.0% | +19.8% |
+| Fund returns | +15.7% | +19.6% | +17.9% | +19.9% |
 | Category average (Equity Mid Cap) | +14.6% | +15.7% | +17.3% | +18.4% |
-| Rank (Equity Mid Cap) | 14 | 3 | 7 | -- |
+| Rank (Equity Mid Cap) | 14 | 4 | 7 | -- |
 
 ## Understand terms
 
@@ -192,11 +192,11 @@ from July 1st 2020
 
 |  | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-|  | [Invesco India Mid Cap Fund Direct GrowthInvesco India Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-mid-cap-fund-direct-growth) | +11.76% | +23.93% | 15,831.37 |
-|  | [HSBC Midcap Fund Direct GrowthHSBC Midcap Fund Direct Growth](/mutual-funds/hsbc-midcap-fund-direct-growth) | +16.10% | +21.18% | 16,771.54 |
-|  | [WhiteOak Capital Mid Cap Fund Direct GrowthWhiteOak Capital Mid Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth) | +9.60% | +20.05% | 7,785.51 |
-|  | [Edelweiss Mid Cap Direct Plan GrowthEdelweiss Mid Cap Direct Plan Growth](/mutual-funds/edelweiss-mid-and-small-cap-fund-direct-growth) | +4.15% | +18.53% | 18,724.52 |
-|  | [Nippon India Growth Mid Cap Fund Direct GrowthNippon India Growth Mid Cap Fund Direct Growth](/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth) | +5.23% | +16.16% | 48,905.07 |
+|  | [Invesco India Mid Cap Fund Direct GrowthInvesco India Mid Cap Fund Direct Growth](/mutual-funds/invesco-india-mid-cap-fund-direct-growth) | +13.57% | +24.11% | 15,831.37 |
+|  | [HSBC Midcap Fund Direct GrowthHSBC Midcap Fund Direct Growth](/mutual-funds/hsbc-midcap-fund-direct-growth) | +18.29% | +20.90% | 16,771.54 |
+|  | [WhiteOak Capital Mid Cap Fund Direct GrowthWhiteOak Capital Mid Cap Fund Direct Growth](/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth) | +10.57% | +19.50% | 7,785.51 |
+|  | [Edelweiss Mid Cap Direct Plan GrowthEdelweiss Mid Cap Direct Plan Growth](/mutual-funds/edelweiss-mid-and-small-cap-fund-direct-growth) | +5.90% | +18.51% | 18,724.52 |
+|  | [Nippon India Growth Mid Cap Fund Direct GrowthNippon India Growth Mid Cap Fund Direct Growth](/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth) | +7.70% | +16.16% | 48,905.07 |
 | [Compare](/mutual-funds/compare/hdfc-mid-cap-fund-direct-growth) | | | | |
 | --- | --- | --- | --- | --- |
 

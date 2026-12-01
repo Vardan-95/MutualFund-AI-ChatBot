@@ -2,13 +2,13 @@
   "scheme_id": "hdfc_mid_cap_direct_growth",
   "scheme_name": "HDFC Mid Cap Fund Direct Growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-  "content_captured_at": "2026-11-30",
-  "scrape_run_id": "46439397353",
+  "content_captured_at": "2026-12-01",
+  "scrape_run_id": "46754558379",
   "nav": {
-    "display": "₹232.01",
-    "amount_inr": 232.01,
-    "as_of_display": "27 Nov '26",
-    "as_of_iso": "27 Nov '26"
+    "display": "₹233.62",
+    "amount_inr": 233.62,
+    "as_of_display": "01 Dec '26",
+    "as_of_iso": "01 Dec '26"
   },
   "minimum_sip": {
     "display": "₹100",
@@ -28,5 +28,5 @@
   },
   "extraction_status": "complete",
   "missing_fields": [],
-  "facts_hash": "7543a2a368945f8e113463ed00c9f6c0c969c73bd74a7acac41e672b3315fa52"
+  "facts_hash": "28360fba9d3c06816a7e1e5f7ce3c05be860d203d9604a4f974d8a76c0f32335"
 }

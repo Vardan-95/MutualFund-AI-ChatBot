@@ -1,20 +1,20 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-30'
-content_hash: df1b6a49f5f7c0c011b8ab8c18a34e39bec6923f59b07a8e542f528b0b814140
+content_captured_at: '2026-12-01'
+content_hash: 8064812049d59e63b0cde392016b345d307b4bff2f01e1dbf25656ff93054bed
 document_type: groww_scheme_page
 expense_ratio_display: 1.18%
 facts_extraction_status: complete
-facts_hash: 8c70d08c97011605c8f1fb118a6fbf14cff6a1490131d1e7b412e4c4f02de3fe
+facts_hash: 1110f0ac3e2181b0feed494a7e16411b831e075bb307546391d22c29edffa604
 fund_size_aum_display: ₹15,108.43 Cr
 minimum_sip_display: ₹500
-nav_as_of: 27 Nov '26
-nav_display: ₹1,576.72
+nav_as_of: 01 Dec '26
+nav_display: ₹1,598.15
 rating_display: '5'
 scheme_category: elss
 scheme_id: hdfc_elss_direct_growth
 scheme_name: HDFC ELSS Tax Saver Fund Direct Plan Growth
-scrape_run_id: '46439397353'
+scrape_run_id: '46754558379'
 source_url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 ---
 
@@ -22,7 +22,7 @@ source_url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-g
 
 | Metric | Value |
 |--------|-------|
-| NAV (as of 27 Nov '26) | ₹1,576.72 |
+| NAV (as of 01 Dec '26) | ₹1,598.15 |
 | Minimum SIP | ₹500 |
 | Fund size (AUM) | ₹15,108.43 Cr |
 | Expense ratio | 1.18% |
@@ -48,10 +48,10 @@ Monthly SIPOne timeMonthly investment₹5,000
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹63,225 |  | +5.38% |
-| 3 years | ₹1,80,000 | ₹1,99,456 |  | +10.81% |
-| 5 years | ₹3,00,000 | ₹4,19,239 |  | +39.75% |
-| 10 years | ₹6,00,000 | ₹13,10,226 |  | +118.37% |
+| 1 year | ₹60,000 | ₹64,173 |  | +6.96% |
+| 3 years | ₹1,80,000 | ₹2,02,848 |  | +12.69% |
+| 5 years | ₹3,00,000 | ₹4,26,322 |  | +42.11% |
+| 10 years | ₹6,00,000 | ₹13,32,620 |  | +122.10% |
 
 ## Holdings (64)
 
@@ -142,9 +142,9 @@ Annualised returnsAbsolute returns
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +14.2% | +15.5% | +14.2% | +14.3% |
+| Fund returns | +14.0% | +15.9% | +14.2% | +14.4% |
 | Category average (Equity ELSS) | +12.3% | +12.2% | +14.7% | +17.3% |
-| Rank (Equity ELSS) | 8 | 3 | 17 | -- |
+| Rank (Equity ELSS) | 8 | 3 | 18 | -- |
 
 ## Understand terms
 

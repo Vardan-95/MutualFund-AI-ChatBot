@@ -1,20 +1,20 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-11-30'
-content_hash: 557d5de134bcf11b7523af7c34a60d3340286ec4299860f1dc183e9cfb94a0e7
+content_captured_at: '2026-12-01'
+content_hash: e58d9bd6ec8299465b9bd38df1a8fa0c01e8eff6d23af936bda3b6b0008d26ed
 document_type: groww_scheme_page
 expense_ratio_display: 0.74%
 facts_extraction_status: complete
-facts_hash: f8a469e1f426341b9f36f55c233bd4015ae063317aa6d9e18f9c09db9f8a9237
+facts_hash: ef215444a7e2b1530349355b674a0695975b9b848c089f9525984818939380f8
 fund_size_aum_display: ₹1,10,441.27 Cr
 minimum_sip_display: ₹100
-nav_as_of: 27 Nov '26
-nav_display: ₹2,410.36
+nav_as_of: 01 Dec '26
+nav_display: ₹2,440.98
 rating_display: '5'
 scheme_category: equity
 scheme_id: hdfc_equity_direct_growth
 scheme_name: HDFC Equity Fund Direct Growth
-scrape_run_id: '46439397353'
+scrape_run_id: '46754558379'
 source_url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 ---
 
@@ -22,7 +22,7 @@ source_url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 
 | Metric | Value |
 |--------|-------|
-| NAV (as of 27 Nov '26) | ₹2,410.36 |
+| NAV (as of 01 Dec '26) | ₹2,440.98 |
 | Minimum SIP | ₹100 |
 | Fund size (AUM) | ₹1,10,441.27 Cr |
 | Expense ratio | 0.74% |
@@ -48,10 +48,10 @@ Monthly SIPOne timeMonthly investment₹5,000
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹64,849 |  | +8.08% |
-| 3 years | ₹1,80,000 | ₹2,12,052 |  | +17.81% |
-| 5 years | ₹3,00,000 | ₹4,51,330 |  | +50.44% |
-| 10 years | ₹6,00,000 | ₹15,29,919 |  | +154.99% |
+| 1 year | ₹60,000 | ₹65,833 |  | +9.72% |
+| 3 years | ₹1,80,000 | ₹2,15,703 |  | +19.84% |
+| 5 years | ₹3,00,000 | ₹4,59,228 |  | +53.08% |
+| 10 years | ₹6,00,000 | ₹15,56,199 |  | +159.37% |
 
 ## Holdings (90)
 
@@ -168,9 +168,9 @@ Annualised returnsAbsolute returns
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +17.6% | +18.6% | +17.2% | +16.2% |
+| Fund returns | +17.5% | +19.2% | +17.2% | +16.4% |
 | Category average (Equity Flexi Cap) | +12.8% | +12.2% | +14.7% | +14.3% |
-| Rank (Equity Flexi Cap) | 6 | 1 | 3 | -- |
+| Rank (Equity Flexi Cap) | 6 | 1 | 2 | -- |
 
 ## Understand terms
 
@@ -201,11 +201,11 @@ from July 1st 2020
 
 |  | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-|  | [ITI Flexi Cap Fund Direct GrowthITI Flexi Cap Fund Direct Growth](/mutual-funds/iti-flexi-cap-fund-direct-growth) | +15.71% | +19.14% | 1,620.64 |
-|  | [HDFC Flexi Cap Direct Plan GrowthHDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +5.64% | +17.56% | 1,10,441.27 |
-|  | [Bank of India Flexi Cap Fund Direct GrowthBank of India Flexi Cap Fund Direct Growth](/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth) | +11.18% | +17.43% | 3,137.40 |
-|  | [360 ONE Flexicap Fund Direct Growth360 ONE Flexicap Fund Direct Growth](/mutual-funds/360-one-flexicap-fund-direct-growth) | +9.18% | +17.21% | 2,200.58 |
-|  | [HSBC Flexi Cap Fund Direct GrowthHSBC Flexi Cap Fund Direct Growth](/mutual-funds/hsbc-india-opportunities-fund-direct-growth) | +7.19% | +15.74% | 5,610.75 |
+|  | [ITI Flexi Cap Fund Direct GrowthITI Flexi Cap Fund Direct Growth](/mutual-funds/iti-flexi-cap-fund-direct-growth) | +17.95% | +19.29% | 1,620.64 |
+|  | [Helios Flexi Cap Fund Direct GrowthHelios Flexi Cap Fund Direct Growth](/mutual-funds/helios-flexi-cap-fund-direct-growth) | +9.05% | +18.30% | 9,057.32 |
+|  | [HDFC Flexi Cap Direct Plan GrowthHDFC Flexi Cap Direct Plan Growth](/mutual-funds/hdfc-equity-fund-direct-growth) | +7.78% | +17.49% | 1,10,441.27 |
+|  | [Bank of India Flexi Cap Fund Direct GrowthBank of India Flexi Cap Fund Direct Growth](/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth) | +12.98% | +17.23% | 3,137.40 |
+|  | [HSBC Flexi Cap Fund Direct GrowthHSBC Flexi Cap Fund Direct Growth](/mutual-funds/hsbc-india-opportunities-fund-direct-growth) | +8.91% | +15.78% | 5,610.75 |
 | [Compare](/mutual-funds/compare/hdfc-equity-fund-direct-growth) | | | | |
 | --- | --- | --- | --- | --- |
 

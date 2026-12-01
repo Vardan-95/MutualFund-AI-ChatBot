@@ -2,13 +2,13 @@
   "scheme_id": "hdfc_elss_direct_growth",
   "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-  "content_captured_at": "2026-11-30",
-  "scrape_run_id": "46439397353",
+  "content_captured_at": "2026-12-01",
+  "scrape_run_id": "46754558379",
   "nav": {
-    "display": "₹1,576.72",
-    "amount_inr": 1576.72,
-    "as_of_display": "27 Nov '26",
-    "as_of_iso": "27 Nov '26"
+    "display": "₹1,598.15",
+    "amount_inr": 1598.15,
+    "as_of_display": "01 Dec '26",
+    "as_of_iso": "01 Dec '26"
   },
   "minimum_sip": {
     "display": "₹500",
@@ -28,5 +28,5 @@
   },
   "extraction_status": "complete",
   "missing_fields": [],
-  "facts_hash": "8c70d08c97011605c8f1fb118a6fbf14cff6a1490131d1e7b412e4c4f02de3fe"
+  "facts_hash": "1110f0ac3e2181b0feed494a7e16411b831e075bb307546391d22c29edffa604"
 }
