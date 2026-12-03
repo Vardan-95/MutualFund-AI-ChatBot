@@ -1,20 +1,20 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-12-01'
-content_hash: 185d3b8c6ef6430117fed9280fdaa0d3de90021e03697d603a6df6696ad37388
+content_captured_at: '2026-12-03'
+content_hash: 0b27600f8f4786095de58a58c505480d1d046c85af17984b7977aed73722d794
 document_type: groww_scheme_page
 expense_ratio_display: 0.82%
 facts_extraction_status: complete
-facts_hash: e10ee973cc04bb6369cacf832856570bb759ac26b2c49b5d60644748f279ca67
+facts_hash: 5188de1800d847ecc6b4aaf684a719cf8a3b86c4badb225a39f7501ee1ce687b
 fund_size_aum_display: ₹26,955.90 Cr
 minimum_sip_display: ₹100
-nav_as_of: 01 Dec '26
-nav_display: ₹288.57
+nav_as_of: 02 Dec '26
+nav_display: ₹287.54
 rating_display: '5'
 scheme_category: focused
 scheme_id: hdfc_focused_direct_growth
 scheme_name: HDFC Focused Fund Direct Growth
-scrape_run_id: '46754558379'
+scrape_run_id: '47025402515'
 source_url: https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth
 ---
 
@@ -22,7 +22,7 @@ source_url: https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth
 
 | Metric | Value |
 |--------|-------|
-| NAV (as of 01 Dec '26) | ₹288.57 |
+| NAV (as of 02 Dec '26) | ₹287.54 |
 | Minimum SIP | ₹100 |
 | Fund size (AUM) | ₹26,955.90 Cr |
 | Expense ratio | 0.82% |
@@ -48,10 +48,10 @@ Monthly SIPOne timeMonthly investment₹5,000
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹65,525 |  | +9.21% |
-| 3 years | ₹1,80,000 | ₹2,13,872 |  | +18.82% |
-| 5 years | ₹3,00,000 | ₹4,57,377 |  | +52.46% |
-| 10 years | ₹6,00,000 | ₹15,29,105 |  | +154.85% |
+| 1 year | ₹60,000 | ₹65,533 |  | +9.22% |
+| 3 years | ₹1,80,000 | ₹2,10,679 |  | +17.04% |
+| 5 years | ₹3,00,000 | ₹4,51,330 |  | +50.44% |
+| 10 years | ₹6,00,000 | ₹15,15,337 |  | +152.56% |
 
 ## Holdings (33)
 
@@ -111,7 +111,7 @@ Annualised returnsAbsolute returns
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +17.1% | +19.6% | +16.1% | +15.3% |
+| Fund returns | +16.4% | +18.9% | +16.2% | +15.2% |
 | Category average (Equity Focused) | +13.8% | +12.7% | +15.1% | +15.1% |
 | Rank (Equity Focused) | 3 | 1 | 3 | -- |
 
@@ -143,11 +143,11 @@ from July 1st 2020
 
 |  | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-|  | [Invesco India Focused Fund Direct GrowthInvesco India Focused Fund Direct Growth](/mutual-funds/invesco-india-focused-fund-direct-growth) | +19.37% | +22.40% | 6,486.06 |
-|  | [HDFC Focused Fund Direct GrowthHDFC Focused Fund Direct Growth](/mutual-funds/hdfc-focused-fund-direct-growth) | +6.46% | +17.05% | 26,955.90 |
-|  | [ITI Focused Fund Direct GrowthITI Focused Fund Direct Growth](/mutual-funds/iti-focused-fund-direct-growth) | +8.47% | +16.28% | 594.40 |
-|  | [Bandhan Focused Fund Direct GrowthBandhan Focused Fund Direct Growth](/mutual-funds/bandhan-focused-fund-direct-growth) | +6.79% | +15.72% | 1,994.33 |
-|  | [SBI Focused Fund Direct Plan GrowthSBI Focused Fund Direct Plan Growth](/mutual-funds/sbi-focused-fund-direct-plan-growth) | +7.99% | +15.37% | 50,423.05 |
+|  | [Invesco India Focused Fund Direct GrowthInvesco India Focused Fund Direct Growth](/mutual-funds/invesco-india-focused-fund-direct-growth) | +18.78% | +21.28% | 6,486.06 |
+|  | [HDFC Focused Fund Direct GrowthHDFC Focused Fund Direct Growth](/mutual-funds/hdfc-focused-fund-direct-growth) | +5.77% | +16.37% | 26,955.90 |
+|  | [SBI Focused Fund Direct Plan GrowthSBI Focused Fund Direct Plan Growth](/mutual-funds/sbi-focused-fund-direct-plan-growth) | +9.94% | +15.99% | 50,423.05 |
+|  | [ITI Focused Fund Direct GrowthITI Focused Fund Direct Growth](/mutual-funds/iti-focused-fund-direct-growth) | +7.50% | +15.97% | 594.40 |
+|  | [Bandhan Focused Fund Direct GrowthBandhan Focused Fund Direct Growth](/mutual-funds/bandhan-focused-fund-direct-growth) | +5.98% | +15.22% | 1,994.33 |
 | [Compare](/mutual-funds/compare/hdfc-focused-fund-direct-growth) | | | | |
 | --- | --- | --- | --- | --- |
 

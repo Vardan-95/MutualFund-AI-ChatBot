@@ -1,20 +1,20 @@
 ---
 amc_name: HDFC Mutual Fund
-content_captured_at: '2026-12-01'
-content_hash: 3ce41110bd5ebb013d6fad8ce7fe4d1a9715d9655227a54fa3af3e356eccb379
+content_captured_at: '2026-12-03'
+content_hash: faf6f8c54dd3a9b4302e50542a43e09d1c17c1d4e994e753462446c060cd5049
 document_type: groww_scheme_page
-expense_ratio_display: 0.99%
+expense_ratio_display: 0.98%
 facts_extraction_status: complete
-facts_hash: 41ec86d3de66943227c9caa525f16fc182ff6fd82d3953c028684debad0d0ec5
+facts_hash: 950e48f070a5346ed000e6a2231583f79c08151cbe57ce4ae3a3921b9ed08b8b
 fund_size_aum_display: ₹37,466.30 Cr
 minimum_sip_display: ₹100
-nav_as_of: 01 Dec '26
-nav_display: ₹1,299.19
+nav_as_of: 02 Dec '26
+nav_display: ₹1,287.57
 rating_display: '4'
 scheme_category: large_cap
 scheme_id: hdfc_large_cap_direct_growth
 scheme_name: HDFC Large Cap Fund Direct Growth
-scrape_run_id: '46754558379'
+scrape_run_id: '47025402515'
 source_url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 ---
 
@@ -22,10 +22,10 @@ source_url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 
 | Metric | Value |
 |--------|-------|
-| NAV (as of 01 Dec '26) | ₹1,299.19 |
+| NAV (as of 02 Dec '26) | ₹1,287.57 |
 | Minimum SIP | ₹100 |
 | Fund size (AUM) | ₹37,466.30 Cr |
-| Expense ratio | 0.99% |
+| Expense ratio | 0.98% |
 | Rating | 4 |
 
 HDFC Large Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
@@ -48,10 +48,10 @@ Monthly SIPOne timeMonthly investment₹5,000
 
 | Over the past | Total investment | Would've become | Historic returns | Returns |
 | --- | --- | --- | --- | --- |
-| 1 year | ₹60,000 | ₹64,021 |  | +6.70% |
-| 3 years | ₹1,80,000 | ₹1,98,082 |  | +10.05% |
-| 5 years | ₹3,00,000 | ₹3,94,996 |  | +31.67% |
-| 10 years | ₹6,00,000 | ₹11,97,654 |  | +99.61% |
+| 1 year | ₹60,000 | ₹63,662 |  | +6.10% |
+| 3 years | ₹1,80,000 | ₹1,94,412 |  | +8.01% |
+| 5 years | ₹3,00,000 | ₹3,88,202 |  | +29.40% |
+| 10 years | ₹6,00,000 | ₹11,78,241 |  | +96.37% |
 
 ## Holdings (48)
 
@@ -126,9 +126,9 @@ Annualised returnsAbsolute returns
 
 | Name | 3Y | 5Y | 10Y | All |
 | --- | --- | --- | --- | --- |
-| Fund returns | +10.5% | +13.1% | +13.5% | +13.3% |
+| Fund returns | +9.6% | +12.3% | +13.6% | +13.2% |
 | Category average (Equity Large Cap) | +12.3% | +11.2% | +13.8% | +13.2% |
-| Rank (Equity Large Cap) | 51 | 8 | 14 | -- |
+| Rank (Equity Large Cap) | 52 | 10 | 14 | -- |
 
 ## Understand terms
 
@@ -158,11 +158,11 @@ from July 1st 2020
 
 |  | Name | 1Y | 3Y | Fund Size(Cr) |
 | --- | --- | --- | --- | --- |
-|  | [Invesco India Large Cap Fund Direct GrowthInvesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +9.25% | +16.27% | 1,994.91 |
-|  | [Bandhan Large Cap Fund Direct GrowthBandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +6.84% | +15.45% | 2,134.77 |
-|  | [Nippon India Large Cap Fund Direct GrowthNippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +2.92% | +13.71% | 52,108.86 |
-|  | [DSP Large Cap Fund Direct GrowthDSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +2.74% | +13.07% | 6,792.75 |
-|  | [HDFC Large Cap Fund Direct GrowthHDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +1.98% | +10.54% | 37,466.30 |
+|  | [Invesco India Large Cap Fund Direct GrowthInvesco India Large Cap Fund Direct Growth](/mutual-funds/invesco-india-large-cap-fund-direct-growth) | +8.09% | +15.29% | 1,994.91 |
+|  | [Bandhan Large Cap Fund Direct GrowthBandhan Large Cap Fund Direct Growth](/mutual-funds/idfc-equity-fund-direct-growth) | +5.76% | +14.57% | 2,134.77 |
+|  | [Nippon India Large Cap Fund Direct GrowthNippon India Large Cap Fund Direct Growth](/mutual-funds/nippon-india-large-cap-fund-direct-growth) | +2.15% | +12.87% | 52,108.86 |
+|  | [DSP Large Cap Fund Direct GrowthDSP Large Cap Fund Direct Growth](/mutual-funds/dsp-large-cap-fund-direct-growth) | +1.38% | +12.12% | 6,792.75 |
+|  | [HDFC Large Cap Fund Direct GrowthHDFC Large Cap Fund Direct Growth](/mutual-funds/hdfc-large-cap-fund-direct-growth) | +1.09% | +9.55% | 37,466.30 |
 | [Compare](/mutual-funds/compare/hdfc-large-cap-fund-direct-growth) | | | | |
 | --- | --- | --- | --- | --- |
 
