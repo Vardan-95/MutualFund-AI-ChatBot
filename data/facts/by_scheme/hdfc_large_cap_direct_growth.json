@@ -2,13 +2,13 @@
   "scheme_id": "hdfc_large_cap_direct_growth",
   "scheme_name": "HDFC Large Cap Fund Direct Growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-  "content_captured_at": "2026-12-03",
-  "scrape_run_id": "47025402515",
+  "content_captured_at": "2026-12-04",
+  "scrape_run_id": "47269331501",
   "nav": {
-    "display": "₹1,287.57",
-    "amount_inr": 1287.57,
-    "as_of_display": "02 Dec '26",
-    "as_of_iso": "02 Dec '26"
+    "display": "₹1,286.73",
+    "amount_inr": 1286.73,
+    "as_of_display": "03 Dec '26",
+    "as_of_iso": "03 Dec '26"
   },
   "minimum_sip": {
     "display": "₹100",
@@ -28,5 +28,5 @@
   },
   "extraction_status": "complete",
   "missing_fields": [],
-  "facts_hash": "950e48f070a5346ed000e6a2231583f79c08151cbe57ce4ae3a3921b9ed08b8b"
+  "facts_hash": "a394ade74c1fc39f41cd753278c37995b63c1f51fed88508138722feb4f2a5e0"
 }

@@ -5,13 +5,13 @@
       "scheme_id": "hdfc_large_cap_direct_growth",
       "scheme_name": "HDFC Large Cap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-      "content_captured_at": "2026-12-03",
-      "scrape_run_id": "47025402515",
+      "content_captured_at": "2026-12-04",
+      "scrape_run_id": "47269331501",
       "nav": {
-        "display": "₹1,287.57",
-        "amount_inr": 1287.57,
-        "as_of_display": "02 Dec '26",
-        "as_of_iso": "02 Dec '26"
+        "display": "₹1,286.73",
+        "amount_inr": 1286.73,
+        "as_of_display": "03 Dec '26",
+        "as_of_iso": "03 Dec '26"
       },
       "minimum_sip": {
         "display": "₹100",
@@ -31,19 +31,19 @@
       },
       "extraction_status": "complete",
       "missing_fields": [],
-      "facts_hash": "950e48f070a5346ed000e6a2231583f79c08151cbe57ce4ae3a3921b9ed08b8b"
+      "facts_hash": "a394ade74c1fc39f41cd753278c37995b63c1f51fed88508138722feb4f2a5e0"
     },
     "hdfc_mid_cap_direct_growth": {
       "scheme_id": "hdfc_mid_cap_direct_growth",
       "scheme_name": "HDFC Mid Cap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-      "content_captured_at": "2026-12-03",
-      "scrape_run_id": "47025402515",
+      "content_captured_at": "2026-12-04",
+      "scrape_run_id": "47269331501",
       "nav": {
-        "display": "₹231.43",
-        "amount_inr": 231.43,
-        "as_of_display": "02 Dec '26",
-        "as_of_iso": "02 Dec '26"
+        "display": "₹231.18",
+        "amount_inr": 231.18,
+        "as_of_display": "03 Dec '26",
+        "as_of_iso": "03 Dec '26"
       },
       "minimum_sip": {
         "display": "₹100",
@@ -63,19 +63,19 @@
       },
       "extraction_status": "complete",
       "missing_fields": [],
-      "facts_hash": "0e43b8529123525c836803973de03819b1e562a60c10073f29cfb6f63944e997"
+      "facts_hash": "7a28d2481bc255103c0b1fd5dc91f09023782c1a9b6fc2792225c803679a594a"
     },
     "hdfc_equity_direct_growth": {
       "scheme_id": "hdfc_equity_direct_growth",
       "scheme_name": "HDFC Equity Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-      "content_captured_at": "2026-12-03",
-      "scrape_run_id": "47025402515",
+      "content_captured_at": "2026-12-04",
+      "scrape_run_id": "47269331501",
       "nav": {
-        "display": "₹2,425.88",
-        "amount_inr": 2425.88,
-        "as_of_display": "02 Dec '26",
-        "as_of_iso": "02 Dec '26"
+        "display": "₹2,430.90",
+        "amount_inr": 2430.9,
+        "as_of_display": "03 Dec '26",
+        "as_of_iso": "03 Dec '26"
       },
       "minimum_sip": {
         "display": "₹100",
@@ -95,19 +95,19 @@
       },
       "extraction_status": "complete",
       "missing_fields": [],
-      "facts_hash": "ead1e9b2d9d82e4c950b1ffc2b397f3f8987295b688b01056096b181fe5a526a"
+      "facts_hash": "2b319383d3949367c1487e536715b2d4acab2563309b659a8c7d05bff27ffcba"
     },
     "hdfc_focused_direct_growth": {
       "scheme_id": "hdfc_focused_direct_growth",
       "scheme_name": "HDFC Focused Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
-      "content_captured_at": "2026-12-03",
-      "scrape_run_id": "47025402515",
+      "content_captured_at": "2026-12-04",
+      "scrape_run_id": "47269331501",
       "nav": {
-        "display": "₹287.54",
-        "amount_inr": 287.54,
-        "as_of_display": "02 Dec '26",
-        "as_of_iso": "02 Dec '26"
+        "display": "₹288.01",
+        "amount_inr": 288.01,
+        "as_of_display": "03 Dec '26",
+        "as_of_iso": "03 Dec '26"
       },
       "minimum_sip": {
         "display": "₹100",
@@ -127,19 +127,19 @@
       },
       "extraction_status": "complete",
       "missing_fields": [],
-      "facts_hash": "5188de1800d847ecc6b4aaf684a719cf8a3b86c4badb225a39f7501ee1ce687b"
+      "facts_hash": "e225dbd5d7517f7ecfe1fddac9a8a8c91d83e7bde5ef09404b1c564377d3998c"
     },
     "hdfc_elss_direct_growth": {
       "scheme_id": "hdfc_elss_direct_growth",
       "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-      "content_captured_at": "2026-12-03",
-      "scrape_run_id": "47025402515",
+      "content_captured_at": "2026-12-04",
+      "scrape_run_id": "47269331501",
       "nav": {
-        "display": "₹1,586.46",
-        "amount_inr": 1586.46,
-        "as_of_display": "02 Dec '26",
-        "as_of_iso": "02 Dec '26"
+        "display": "₹1,584.36",
+        "amount_inr": 1584.36,
+        "as_of_display": "03 Dec '26",
+        "as_of_iso": "03 Dec '26"
       },
       "minimum_sip": {
         "display": "₹500",
@@ -159,10 +159,10 @@
       },
       "extraction_status": "complete",
       "missing_fields": [],
-      "facts_hash": "26eb8aa2a76d5a8d1a70ab008f7c7e7011dfcb001c7c220c7444e5a89106513d"
+      "facts_hash": "927bf643c34dc564d643384e51c605eb7cd31f9620ab60d5d15b04f75999a9a5"
     }
   },
-  "scrape_run_id": "47025402515",
-  "content_captured_at": "2026-12-03",
-  "updated_at": "2026-12-03T03:10:06.399508+00:00"
+  "scrape_run_id": "47269331501",
+  "content_captured_at": "2026-12-04",
+  "updated_at": "2026-12-04T04:50:03.836178+00:00"
 }
